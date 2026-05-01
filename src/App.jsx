@@ -326,7 +326,7 @@ const Contact = () => (
   <section id="contact" className="mb-24">
     <h2 className="section-title">{'['} CONTACT_TERMINAL {']'}</h2>
     <div className="border-neon p-8 hard-shadow terminal-box" style={{ fontSize: '1.2rem', lineHeight: '2' }}>
-      <div>{'>'} EMAIL: prasadbhagyawant.scoe.it@gmail.com</div>
+      <div>{'>'} EMAIL: prasadbhagyawant944@gmail.com</div>
       <div>{'>'} PHONE: +91-7972695747</div>
       <div>{'>'} LOCATION: PUNE, INDIA</div>
       <div>{'>'} LINKEDIN: prasad-bhagyawant-71606736b</div>
